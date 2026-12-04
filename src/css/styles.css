@@ -1,0 +1,58 @@
+
+#colores-uno {
+  width: 100%;          /* Ocupa todo el ancho de la pantalla */
+  height: 80px;         /* Alto fijo de 80 píxeles */
+  background-color: #2c3e50;
+  color: white;
+  padding: 15px;
+
+}
+
+.tamano {
+      width: 90%;           /* Ancho flexible del 90% */
+  height: 150px;
+  background-color: #ecf0f1;
+  border: 2px solid #bdc3c7;
+  margin: 20px auto;
+  padding: 15px;
+}
+#pequena {
+  width: 300px;         /* Anula el 90% de .caja y lo deja fijo en 300px */
+  height: 100px;        /* Anula los 150px de .caja y lo hace más chaparro */
+  background-color: #f9e79f; /* Le cambia el color para distinguirlo */
+  color: black;
+}
+div.tamano {  /*Regla especifica para div con class ="tamano"*/
+      width: 90%;           /* Ancho flexible del 90% */
+  height: 150px;
+  background-color: #0f84a1;
+  border: 2px solid #bdc3c7;
+  margin: 20px auto;
+  padding: 15px;
+  color: white;
+}
+
+/* Estilo del contenedor padre */
+#banner-superior {
+  background-color: #1a252f;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+/* Regla general para cualquier elemento con .texto-grande (10 puntos) */
+.texto-grande {
+  font-size: 36px;
+  color: #333;
+}
+
+h1.texto-grande {
+
+  color: #abdd14;
+}
+
+/* Regla combinada: solo aplica a .texto-grande si está ADENTRO de #banner-superior (110 puntos) */
+#banner-superior .texto-grande {
+  text-transform: uppercase; /* Lo convierte a MAYÚSCULAS */
+  color: #f1c40f;            /* Gana sobre el #333 de arriba y lo pinta dorado */
+}
